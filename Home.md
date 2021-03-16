@@ -18,3 +18,4 @@ None at the moment. If you want to see a feature added to this layout pack, let 
     - [js](https://github.com/nicnacnic/speedcontrol-layouts/wiki/JS)
         - [layouts](https://github.com/nicnacnic/speedcontrol-layouts/wiki/JS-Layouts)
         - [third-party](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Third-Party)
+## [NodeCG Speedcontrol Config File Example](https://github.com/nicnacnic/speedcontrol-layouts/wiki/NodeCG-Speedcontrol-Config-File-Example)
