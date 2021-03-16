@@ -1,8 +1,12 @@
 Welcome to the speedcontrol-layouts wiki!
+## Known Bugs
 
+## Planned Features
+# Table Of Contents
+## User Guide
+## Basic Customization
+## Advanced Customization
 ## Folder Structure
-- [extension](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Extension)
-    - [utils](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Utilities)
 - [graphics](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Graphics)
     - [css](https://github.com/nicnacnic/speedcontrol-layouts/wiki/CSS)
     - [fonts](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Fonts)
@@ -13,5 +17,3 @@ Welcome to the speedcontrol-layouts wiki!
     - [js](https://github.com/nicnacnic/speedcontrol-layouts/wiki/JS)
         - [layouts](https://github.com/nicnacnic/speedcontrol-layouts/wiki/JS-Layouts)
         - [third-party](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Third-Party)
-
-## Important Files
