@@ -14,7 +14,7 @@ To enable Tiltify support, go into the config (```<path_to_nodecg>/cfg/speedcont
 
 Your campaign ID can be found in your campaign URL. It is a 5-digit number. To get your authentication token, go to Dashboard > My Account > Connected Accounts > Your Applications. Click on ```Create Application```, enter a name (doesn't matter what), and enter a redirect URL. The redirect URL needs to be the URL of your dashboard, so for example if your dashboard URL is ```https://localhost:9090```, that would also be your redirect URL.
 
-Make sure to save the file, then launch NodeCG. If everything is correct, your donation total should be showing in the intermission scene and the omnibar! To customize what is shown in the omnibar, please look below at [omnibar]().
+Make sure to save the file, then launch NodeCG. If everything is correct, your donation total should be showing in the intermission scene and the omnibar! To customize what is shown in the omnibar, please look below at [omnibar](https://github.com/nicnacnic/speedcontrol-layouts/wiki/User-Guide#omnibar).
 
 ### Omnibar
 ### Customizable Host
