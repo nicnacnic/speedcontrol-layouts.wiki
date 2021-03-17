@@ -1,4 +1,13 @@
 ## Contents
+- [Overview](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#overview)
+- [Features](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#features)
+   - [Tiltify](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#tiltify)
+   - [Sponsor Images](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#sponsor-images)
+   - [Omnibar](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#omnibar)
+   - [Showing The Current Host](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#showing-the-current-host)
+   - [Showing Runner Pronouns](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#showing-runner-pronouns)
+- [Using These Layouts](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#using-these-layouts)
+- [Using These Layouts On Another Computer](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#using-these-layouts-on-another-computer)
 
 ## Overview
 Thank your for using speedcontrol-layouts! This setup and user guide walks you through the setup process for all the new features added by these layouts, and shows you how to use them! Please note that this is not a user guide for [NodeCG Speedcontrol](https://github.com/speedcontrol/nodecg-speedcontrol), a full guide can be found on their Github repo.
