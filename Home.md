@@ -1,8 +1,11 @@
 Welcome to the speedcontrol-layouts wiki!
+
 ## Known Bugs
 Thankfully, none.
+
 ## Planned Features
-None at the moment. If you want to see a feature added to this layout pack, let me know!
+Oengus donations/incentives support.
+
 # Table Of Contents
 ## [User Guide](https://github.com/nicnacnic/speedcontrol-layouts/wiki/User-Guide)
 ## [Basic Customization](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Basic-Customization)
