@@ -7,7 +7,7 @@ Thankfully, none.
 Oengus donations/incentives support.
 
 # Table Of Contents
-## [User Guide](https://github.com/nicnacnic/speedcontrol-layouts/wiki/User-Guide)
+## [Setup and User Guide](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide)
 ## [Basic Customization](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Basic-Customization)
 ## [Advanced Customization](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Advanced-Customization)
 ## [Folder Structure](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Folder-Structure)
