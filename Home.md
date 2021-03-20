@@ -4,7 +4,7 @@ Welcome to the speedcontrol-layouts wiki!
 Thankfully, none.
 
 ## Planned Features
-None at the moment!
+Updating the wiki with more detailed information on how to edit layouts. Basic information is already complete.
 
 # Table Of Contents
 ## [Home](https://github.com/nicnacnic/speedcontrol-layouts/wiki)
@@ -12,6 +12,7 @@ None at the moment!
 - [Overview](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#overview)
 - [Features](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#features)
    - [Tiltify](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#tiltify)
+   - [Oengus](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#oengus)
    - [Sponsor Images](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#sponsor-images)
    - [Omnibar](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#omnibar)
    - [Showing The Current Host](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#showing-the-current-host)
