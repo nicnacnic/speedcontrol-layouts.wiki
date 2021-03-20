@@ -2,7 +2,7 @@
 - [Overview](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#overview)
 - [Features](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#features)
    - [Tiltify](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#tiltify)
-   - [Oengus[(https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#oengus)
+   - [Oengus](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#oengus)
    - [Sponsor Images](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#sponsor-images)
    - [Omnibar](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#omnibar)
    - [Showing The Current Host](https://github.com/nicnacnic/speedcontrol-layouts/wiki/Setup-and-User-Guide#showing-the-current-host)
