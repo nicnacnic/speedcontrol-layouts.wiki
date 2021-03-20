@@ -4,7 +4,7 @@ Welcome to the speedcontrol-layouts wiki!
 Thankfully, none.
 
 ## Planned Features
-Oengus donations/incentives support.
+None at the moment!
 
 # Table Of Contents
 ## [Home](https://github.com/nicnacnic/speedcontrol-layouts/wiki)
